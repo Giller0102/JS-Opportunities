@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevLab | Магия веб-разработки</title>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header__container">
+            <a href="#" class="logo header__logo">
+                DEV<span class="logo__accent">LAB</span>
+            </a>
+            <div class="timer header__timer" id="headerTimer">00:00</div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero__container">
+                <h1 class="hero__title">Создаём <span class="neon-text">цифровое будущее</span></h1>
+                <p class="hero__text">HTML, CSS, JavaScript - не просто слова. Они вдыхают жизнь в линии кода.</p>
+                <a href="#test" class="button hero__button">Пройти тест по JS</a>
+            </div>
+        </section>
+
+        <section class="carousel-section">
+            <div class="container">
+                <h2 class="section-title">Инструменты <span class="neon-text">мастеров</span></h2>
+                <div class="carousel">
+                    <button class="carousel__button carousel__button--prev" aria-label="Предыдущий слайд">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <div class="carousel__track-container">
+                        <ul class="carousel__track">
+                        </ul>
+                    </div>
+                    <button class="carousel__button carousel__button--next" aria-label="Следующий слайд">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                    <div class="carousel__nav">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="tabs-section">
+            <div class="container">
+                <h2 class="section-title">Почему <span class="neon-text">именно эти технологии</span>?</h2>
+                <div class="tabs">
+                    <ul class="tabs__list">
+                        <li class="tabs__item tabs__item--active" data-tab="1">Скорость</li>
+                        <li class="tabs__item" data-tab="2">Красота</li>
+                        <li class="tabs__item" data-tab="3">Инновации</li>
+                    </ul>
+                    <div class="tabs__content">
+                        <div class="tabs__pane tabs__pane--active" data-tab="1">
+                            <h3>Оптимизация и производительность</h3>
+                            <p>Современные сайты загружаются мгновенно благодаря асинхронным запросам, ленивой загрузке и правильной структуре кода. Для этого используется Flexbox и Grid, чтобы избежать лишних обёрток.</p>
+                        </div>
+                        <div class="tabs__pane" data-tab="2">
+                            <h3>Эстетика и внимание к деталям</h3>
+                            <p>Градиенты, тени, цветовые акценты - каждая мелочь работает на общее впечатление. Псевдоэлементы и анимации делают интерфейс живым.</p>
+                        </div>
+                        <div class="tabs__pane" data-tab="3">
+                            <h3>Всегда на острие</h3>
+                            <p>CSS Grid, кастомные свойства, API JavaScript - следите за стандартами и внедряйте, сохраняя поддержку старых браузеров.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="test" class="test-section">
+            <div class="container">
+                <h2 class="section-title">Тест на знание <span class="neon-text">JavaScript</span></h2>
+                <div class="test">
+                    <form class="test__form" id="testForm">
+                    </form>
+                    <div class="test__result" id="testResult" style="display: none;">
+                        <div class="result-chart">
+                            <div class="pie" id="pieChart"></div>
+                            <div class="result-percent" id="resultPercent">0%</div>
+                        </div>
+                        <p class="result-text" id="resultText"></p>
+                    </div>
+                    <button class="button test__button" id="submitTest">Проверить ответы</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="mood-section">
+            <div class="container">
+                <h2 class="section-title">Твоё <span class="neon-text">настроение</span></h2>
+                <div class="mood">
+                    <p class="mood__question">Как ты себя чувствуешь сегодня?</p>
+                    <div class="mood__slider-container">
+                        <input type="range" min="1" max="10" value="5" class="mood__slider" id="moodSlider">
+                        <div class="mood__emoji" id="moodEmoji">😐</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__container">
+            <a href="#" class="logo footer__logo">
+                DEV<span class="logo__accent">LAB</span>
+            </a>
+            <div class="timer footer__timer" id="footerTimer">00:00</div>
+            <a href="#" class="footer__up"><i class="fas fa-arrow-up"></i></a>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
